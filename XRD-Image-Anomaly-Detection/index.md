@@ -49,7 +49,7 @@ The other three are less convincing. Loop scattering leans on saturated pixels, 
 
 ## Code
 
-Written in Python with NumPy, SciPy, scikit-image, and scikit-learn. The code is in this folder: [`xrdpipe/`](xrdpipe/) has the pipeline; see [`README.md`](README.md) for instructions.
+Written in Python with NumPy, SciPy, scikit-image, and scikit-learn. The code is on GitHub: [SinanMuratoglu/XRD-Image-Anomaly-Detection](https://github.com/SinanMuratoglu/XRD-Image-Anomaly-Detection). [`xrdpipe/`](https://github.com/SinanMuratoglu/XRD-Image-Anomaly-Detection/tree/main/xrdpipe) has the pipeline; see the [README](https://github.com/SinanMuratoglu/XRD-Image-Anomaly-Detection#readme) for instructions.
 
 *Dataset: A. Czyzewski, F. Krawiec, D. Brzezinski, P. J. Porebski, "RefleX: X-ray diffraction images dataset," Zenodo (2019), [10.5281/zenodo.2605120](https://doi.org/10.5281/zenodo.2605120), CC BY 4.0.*
 

@@ -2,6 +2,15 @@
 title: Projects
 ---
 <div class="project" style="display:flex; flex-wrap:wrap; align-items:center; gap:20px; margin-bottom:32px;">
+  <a href="Void-Swelling-Model/"><img src="assets/thumbs/void-swelling.jpg" alt="Plot of void swelling rate vs. irradiation temperature at three dose rates" width="240" style="border-radius:6px; border:1px solid #333;"></a>
+  <div style="flex:1; min-width:220px;">
+    <h2>Void Swelling in Irradiated Stainless Steel</h2>
+    <p>Rate-theory model of radiation-induced void swelling in 316 stainless steel, a key lifetime limit for reactor core materials</p>
+    <p><a href="Void-Swelling-Model/">Check it out →</a></p>
+  </div>
+</div>
+
+<div class="project" style="display:flex; flex-wrap:wrap; align-items:center; gap:20px; margin-bottom:32px;">
   <a href="XRD-Image-Anomaly-Detection/"><img src="assets/thumbs/xrd.jpg" alt="X-ray diffraction image with ice rings marked" width="240" style="border-radius:6px; border:1px solid #333;"></a>
   <div style="flex:1; min-width:220px;">
     <h2>X-Ray Diffraction Image Analysis Pipeline</h2>
