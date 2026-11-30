@@ -40,10 +40,10 @@ ROC-AUC measures how well (0-1) the model ranks images with a problem above imag
 
 To find what the model relies on, I shuffled one feature at a time on the validation set and measured how much the score dropped ([permutation importance](https://scikit-learn.org/stable/modules/permutation_importance.html)). For four of the problems, the reasoning lines up with the physics:
 
-- **Ice rings** are flagged mainly by the number of rings, whether the sharpest one goes all the way around, and how sharp it is.
-- **Background rings** are flagged by broad humps in the ring profile.
-- **Strong background** comes almost entirely from the background level.
-- **Artifacts** are flagged by the straight-streak detector.
+- Ice rings are flagged mainly by the number of rings, whether the sharpest one goes all the way around, and how sharp it is.
+- Background rings are flagged by broad humps in the ring profile.
+- Strong background comes almost entirely from the background level.
+- Artifacts are flagged by the straight-streak detector.
 
 The other three are less convincing. Loop scattering leans on saturated pixels, though one-sided brightness helps too. Non-uniform detector response leans on dead area and saturated pixels, and diffuse scattering on Bragg spot density and saturated pixels. These are correlations rather than physical signatures of those problems. Diffuse scattering also has only 44 examples in the test set, so its yes/no calls are unreliable despite the decent ranking. Future versions will use features that describe the shape of those signals directly.
 
