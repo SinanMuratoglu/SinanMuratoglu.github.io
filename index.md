@@ -5,7 +5,7 @@ title: Projects
   <a href="Void-Swelling-Model/"><img src="assets/thumbs/void-swelling.jpg" alt="Plot of void swelling rate vs. irradiation temperature at three dose rates" width="240" style="border-radius:6px; border:1px solid #333;"></a>
   <div style="flex:1; min-width:220px;">
     <h2>Void Swelling in Irradiated Stainless Steel</h2>
-    <p>Rate-theory model of radiation-induced void swelling in 316 stainless steel, a key lifetime limit for reactor core materials</p>
+    <p>Rate-theory model of void swelling in 316 stainless steel under reactor irradiation</p>
     <p><a href="Void-Swelling-Model/">Check it out →</a></p>
   </div>
 </div>
