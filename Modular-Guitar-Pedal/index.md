@@ -12,6 +12,23 @@ A distortion pedal built around a breadboard instead of a soldered board, so the
 
 Breadboard-stage parts are from Tayda Electronics. There are two controls on the top panel, gain and level, plus a stomp switch, and the input/output jacks are on the sides.
 
+<img src="breadboard.jpg" alt="Distortion circuit on a breadboard with footswitch, 9 V battery, pots, and input/output jacks" width="50%">
+
+*The working circuit on the breadboard, before soldering*
+
+## Demo
+
+<div style="display:flex; flex-wrap:wrap; gap:20px;">
+  <div style="flex:1; min-width:220px;">
+    <p><strong>Distortion off</strong></p>
+    <video src="distortion-off.mp4" controls playsinline width="100%"></video>
+  </div>
+  <div style="flex:1; min-width:220px;">
+    <p><strong>Distortion on</strong></p>
+    <video src="distortion-on.mp4" controls playsinline width="100%"></video>
+  </div>
+</div>
+
 ## Enclosure
 
 - Uniform 1.5 mm steel (the shop brake tops out around there)

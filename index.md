@@ -47,6 +47,7 @@ title: Projects
 </div>
 
 <div class="project" style="display:flex; flex-wrap:wrap; align-items:center; gap:20px; margin-bottom:32px;">
+  <a href="Modular-Guitar-Pedal/"><img src="assets/thumbs/guitar-pedal.jpg" alt="Distortion pedal circuit on a breadboard" width="240" style="border-radius:6px; border:1px solid #333;"></a>
   <div style="flex:1; min-width:220px;">
     <h2>Modular Guitar Pedal</h2>
     <p>Breadboard-based distortion pedal in a welded sheet-metal enclosure (in progress)</p>
