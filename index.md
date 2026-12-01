@@ -46,6 +46,10 @@ title: Projects
   </div>
 </div>
 
-## Modular Guitar Pedal
-
-Coming soon
+<div class="project" style="display:flex; flex-wrap:wrap; align-items:center; gap:20px; margin-bottom:32px;">
+  <div style="flex:1; min-width:220px;">
+    <h2>Modular Guitar Pedal</h2>
+    <p>Breadboard-based distortion pedal in a welded sheet-metal enclosure (in progress)</p>
+    <p><a href="Modular-Guitar-Pedal/">Check it out →</a></p>
+  </div>
+</div>
