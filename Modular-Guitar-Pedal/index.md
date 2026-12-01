@@ -12,9 +12,9 @@ A distortion pedal built around a breadboard instead of a soldered board, so the
 
 Breadboard-stage parts are from Tayda Electronics. There are three controls, gain, tone, and level, plus a stomp switch, and the input/output jacks are on the sides.
 
-<img src="breadboard.jpg" alt="Distortion circuit on a breadboard with footswitch and 9 V battery" width="50%">
+<img src="breadboard.jpg" alt="Distortion circuit on a breadboard wired to the input/output jacks, footswitch, LED, and pots" width="50%">
 
-*The working circuit on the breadboard, before soldering*
+*The working circuit on the breadboard, with some of the off-board wiring soldered*
 
 <a href="schematic.png"><img src="schematic.png" alt="Schematic of the breadboard test circuit: TL072 gain stage with 1N4148 clipping diodes, tone filter, buffer, level pot, and 4.5 V bias supply" style="width:100%; max-width:900px; height:auto; background:#fff; border-radius:6px;"></a>
 
@@ -43,5 +43,9 @@ Breadboard-stage parts are from Tayda Electronics. There are three controls, gai
 - 65 × 150 × 50 mm interior
 - Breadboard sits on a sheet-metal tray that slides in on welded guide rails from the open end
 - Parts cut and bent using sheet-metal tools
+
+<img src="enclosure-parts.jpg" alt="Three cut and bent steel enclosure parts laid side by side" style="width:100%; max-width:700px; height:auto;">
+
+*Cut and bent enclosure parts*
 
 [← Back to projects](../)
