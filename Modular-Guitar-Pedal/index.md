@@ -6,7 +6,7 @@ title: Modular Guitar Pedal
 
 *In progress*
 
-A distortion pedal built around a breadboard instead of a soldered board, so the circuit can be swapped or reworked without opening up a finished build. The enclosure is a welded sheet-metal housing designed in SolidWorks, with the tolerancing and functional dimensioning (GD&T) done properly so the parts actually fit together.
+A distortion pedal built around a breadboard instead of a soldered board, so the circuit can be swapped or reworked without opening up a finished build. The enclosure is a welded sheet-metal housing designed in SolidWorks. The geometry was edited (flange and curved front) and the sheet metal gauge was selected to withstand repeated stomping forces using FEA in Ansys.
 
 ## Circuit
 
