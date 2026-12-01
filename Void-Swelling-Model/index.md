@@ -20,7 +20,7 @@ Swelling vs. temperature is bell-shaped. At low T, vacancies move slowly and mos
 
 <img src="4_critical_radius.png" alt="Critical void radius vs. temperature" style="width: 600px; height: auto;">
 
-At a given temperature, voids smaller than r_c dissolve and larger ones grow. r_c rises steeply with temperature, which explains the sharp high-temperature cutoff: once r_c is larger than the embryo size, voids don't proliferate.
+At a given temperature, voids smaller than r_c dissolve and larger ones grow. r_c rises steeply with temperature, which explains the sharp high-temperature cutoff: once r_c is larger than the embryo size, voids don't proliferate. For this model, T_crit is the highest temperature where new 1.5 nm voids can grow. Above T_crit, new voids dissolve, so only voids already larger than r_c can grow, which is why the swelling-rate plot, which uses 10 nm voids, extends beyond T_crit.
 
 <img src="5_sink_balance.png" alt="Swelling rate vs. sink-strength ratio" style="width: 600px; height: auto;">
 
