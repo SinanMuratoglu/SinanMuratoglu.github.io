@@ -16,7 +16,7 @@ The full stiff system (Cv, Ci, r) is integrated with LSODA. For long dose histor
 
 ## Results
 
-Swelling vs. temperature is bell-shaped. At low T, vacancies move slowly and mostly recombine. At high T, voids thermally emit vacancies faster than the bias delivers them. The peak sits near 560 °C at 10⁻⁶ dpa/s and moves about 170 °C higher at ion-beam dose rates.
+Swelling vs. temperature is bell-shaped. At low T, vacancies move slowly and mostly recombine. At high T, voids thermally emit vacancies faster than the bias delivers them. The peak sits near 560 °C at 10⁻⁶ dpa/s and moves about 170 °C higher at ion-beam dose rates. In practice labs use shifts of ~100–150 °C, but this doesn't reproduce helium effects. Peak rate (~0.7 %/dpa) is close to the ~1 %/dpa terminal rate measured in austenitic steels (see [this paper from Garner](https://store.astm.org/stp37361s.html)).
 
 <img src="4_critical_radius.png" alt="Critical void radius vs. temperature" style="width: 600px; height: auto;">
 
@@ -24,7 +24,7 @@ At a given temperature, voids smaller than r_c dissolve and larger ones grow. r_
 
 <img src="5_sink_balance.png" alt="Swelling rate vs. sink-strength ratio" style="width: 600px; height: auto;">
 
-Swelling is fastest when dislocation and void sink strengths are comparable (Q ≈ 1–3). This is why cold work and dense precipitate/sink microstructures are used to make swelling-resistant alloys.
+Swelling is fastest when dislocation and void sink strengths are comparable (Q ≈ 1–3). Raising dislocation density (e.g. cold work) pushes Q up and slows swelling in the model, though in real 316 cold work mostly works by delaying swelling onset (see [this paper from Garner](https://store.astm.org/stp38167s.html)).
 
 ## Code
 
