@@ -10,7 +10,7 @@ A distortion pedal built around a breadboard instead of a soldered board, so the
 
 ## Circuit
 
-Breadboard-stage parts are from Tayda Electronics. There are two controls on the top panel, gain and level, plus a stomp switch, and the input/output jacks are on the sides.
+Breadboard-stage parts are from Tayda Electronics. There are three controls on the top panel, gain, tone, and level, plus a stomp switch, and the input/output jacks are on the sides.
 
 <img src="breadboard.jpg" alt="Distortion circuit on a breadboard with footswitch, 9 V battery, pots, and input/output jacks" width="50%">
 
