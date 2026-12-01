@@ -16,6 +16,10 @@ Breadboard-stage parts are from Tayda Electronics. There are two controls on the
 
 *The working circuit on the breadboard, before soldering*
 
+<a href="schematic.png"><img src="schematic.png" alt="Schematic of the breadboard test circuit: TL072 gain stage with 1N4148 clipping diodes, tone filter, buffer, level pot, and 4.5 V bias supply" style="width:100%; max-width:900px; height:auto; background:#fff; border-radius:6px;"></a>
+
+*Breadboard test circuit schematic (click to enlarge)*
+
 ## Demo
 
 <div style="display:flex; flex-wrap:wrap; gap:20px;">
