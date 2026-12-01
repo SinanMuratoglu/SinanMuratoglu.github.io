@@ -41,8 +41,7 @@ Breadboard-stage parts are from Tayda Electronics. There are two controls on the
 
 - Uniform 1.5 mm steel (the shop brake tops out around there)
 - 65 × 150 × 50 mm interior
-- Base and walls welded; the lid and end panel form a hood hinged at the back
-- Breadboard sits on a sheet-metal tray that slides in on four guide brackets from the open end
-- Parts waterjet cut from flat-pattern sketches
+- Breadboard sits on a sheet-metal tray that slides in on welded guide rails from the open end
+- Parts cut and bent using sheet-metal tools
 
 [← Back to projects](../)
