@@ -20,6 +20,10 @@ Breadboard-stage parts are from Tayda Electronics. There are two controls on the
 
 *Breadboard test circuit schematic (click to enlarge)*
 
+- The first stage boosts the signal about 12–33× (roughly 21–30 dB, depending on the gain pot), and the 1N4148 diodes clip it
+- The tone filter's corner sweeps from about 48 kHz down to about 480 Hz
+- After that come a buffer and the level pot
+
 ## Demo
 
 <div style="display:flex; flex-wrap:wrap; gap:20px;">
